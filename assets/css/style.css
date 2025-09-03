@@ -1,0 +1,116 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background: url('images/sanctuary-night-garden') no-repeat center center fixed;
+  background-size: cover;
+  color: #fdfdfd;
+  font-family: 'Cormorant Garamond', serif;
+  line-height: 1.6;
+}
+
+.hero {
+    background-image: url('../images/sanctuary-night-garden.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.6); /* transparent black overlay */
+    padding: 2rem;
+    border-radius: 12px;
+    margin: 2rem auto;
+    max-width: 900px;
+    color: #fff; /* make text white */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.overlay {
+    background: rgba(red, green, blue, alpha);
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #d4c4ff;
+}
+h1, h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #a6c9ff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffddf4;
+}
+
+.tagline {
+    font-style: italic;
+    color: #a7ffe9;
+    margin-bottom: 1rem;
+}
+
+.cta-links {
+    margin-top: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.cta-links a {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.75rem 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    color:  #c0a0ff;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.cta-links a:hover {
+    background: rgba(255, 255, 255,0.2);
+    transform: scale(1.05);
+    text-decoration: underline;
+    color: #fff7aa;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+}
+
